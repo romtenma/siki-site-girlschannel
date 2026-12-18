@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { join } from 'node:path'
 import test from 'node:test'
 
-import { createTestContext, readManifest, runAction, runReply, runResolveUrl, runThread, runThreadList, runVote } from 'siki-site-plugin-sdk/testing'
+import { createTestContext, readManifest, runAction, runReply, runResolveUrl, runThread, runThreadList, runVote } from '@romtenma/siki-site-plugin-sdk/testing'
 import plugin, { commentBody, PAGE_SIZE, pageOf, parseTopicList, parseTopicPage, postUrl, readAnswer, siteTime, topicUrl } from '../src/index'
 
 // Pages are built here in the shape of girlschannel.net's pages (December 2026) rather

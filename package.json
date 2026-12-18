@@ -17,12 +17,24 @@
     "post": {
       "reply": true,
       "files": {
-        "types": ["image/jpeg", "image/png", "image/gif", "image/webp"],
+        "types": [
+          "image/jpeg",
+          "image/png",
+          "image/gif",
+          "image/webp"
+        ],
         "maxBytes": 5000000
       },
-      "votes": ["up", "down"],
+      "votes": [
+        "up",
+        "down"
+      ],
       "actions": [
-        { "id": "report", "label": "通報", "confirm": "このコメントを通報しますか?" }
+        {
+          "id": "report",
+          "label": "通報",
+          "confirm": "このコメントを通報しますか?"
+        }
       ]
     },
     "thread": {
@@ -39,9 +51,9 @@
     "pack": "npm run build && siki-site pack"
   },
   "devDependencies": {
+    "@romtenma/siki-site-plugin-sdk": "^1.1.0",
     "@types/node": "^20.19.43",
     "esbuild": "^0.28.2",
-    "siki-site-plugin-sdk": "file:./tools/siki-site-plugin-sdk",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   }
